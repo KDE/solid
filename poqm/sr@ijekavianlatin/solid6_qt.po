@@ -1,13 +1,14 @@
 # Translation of solid5_qt.po into Serbian.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2009, 2010, 2011, 2012, 2013, 2014, 2017.
 # Dalibor Djuric <daliborddjuric@gmail.com>, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: solid5_qt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-01-24 18:50+0000\n"
-"PO-Revision-Date: 2017-09-29 18:09+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-01 11:28+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavianlatin\n"
 "MIME-Version: 1.0\n"
@@ -30,51 +31,42 @@ msgstr "%1 na %2"
 #, qt-format
 msgctxt "%1 is mountpoint, %2 is fs type"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: solid/devices/backends/fstab/fstabmanager.cpp:80
 msgctxt "Solid::Backends::Fstab::FstabManager|"
 msgid "Filesystem Volumes"
-msgstr ""
+msgstr "Prostori fajl sistema"
 
 #: solid/devices/backends/fstab/fstabmanager.cpp:81
-#, fuzzy
-#| msgctxt "Solid::Backends::UDev::UDevManager|"
-#| msgid "Devices declared in your system"
 msgctxt "Solid::Backends::Fstab::FstabManager|"
 msgid "Mountable filesystems declared in your system"
-msgstr "Uređaji deklarisani na sistemu"
+msgstr "Montirljivi fajl sistemi deklarisani na sistemu"
 
 #: solid/devices/backends/imobile/imobiledevice.cpp:90
 msgctxt "imobiledevice|Company name"
 msgid "Apple"
-msgstr ""
+msgstr "Apple"
 
 #: solid/devices/backends/imobile/imobilemanager.cpp:101
-#, fuzzy
-#| msgctxt "Solid::Backends::UDev::UDevManager|"
-#| msgid "Devices"
 msgctxt "Solid::Backends::IMobile::Manager|"
 msgid "iDevice"
-msgstr "Uređaji"
+msgstr "iDevice"
 
 #: solid/devices/backends/imobile/imobilemanager.cpp:102
-#, fuzzy
-#| msgctxt "Solid::Backends::UDisks2::Manager|"
-#| msgid "Storage devices"
 msgctxt "Solid::Backends::IMobile::Manager|"
 msgid "iOS devices"
-msgstr "Skladišni uređaji"
+msgstr "iOS uređaji"
 
 #: solid/devices/backends/kdeconnect/kdeconnectmanager.cpp:49
 msgctxt "Solid::Backends::KdeConnect::Manager|"
 msgid "KDE Connect"
-msgstr ""
+msgstr "KDE‑konekcija"
 
 #: solid/devices/backends/kdeconnect/kdeconnectmanager.cpp:50
 msgctxt "Solid::Backends::KdeConnect::Manager|"
 msgid "Battery and storage from connected devices"
-msgstr ""
+msgstr "Baterija i skladište sa povezanih uređaja"
 
 #: solid/devices/backends/udev/udevdevice.cpp:147
 msgctxt "Solid::Backends::UDev::UDevDevice|"
@@ -124,43 +116,37 @@ msgstr "%1 B"
 #, qt-format
 msgctxt "udisksdevice|"
 msgid "%1 kB"
-msgstr ""
+msgstr "%1 kB"
 
 #. MetricBinaryDialect size in 10^6 bytes
 #. ----------
 #. JEDECBinaryDialect memory size in 10^20 bytes
 #: solid/devices/backends/udisks2/udisksdevice.cpp:91
 #: solid/devices/backends/udisks2/udisksdevice.cpp:121
-#, fuzzy, qt-format
-#| msgctxt "udisksdevice|"
-#| msgid "%1 MiB"
+#, qt-format
 msgctxt "udisksdevice|"
 msgid "%1 MB"
-msgstr "%1 MiB"
+msgstr "%1 MB"
 
 #. MetricBinaryDialect size in 10^9 bytes
 #. ----------
 #. JEDECBinaryDialect memory size in 10^30 bytes
 #: solid/devices/backends/udisks2/udisksdevice.cpp:94
 #: solid/devices/backends/udisks2/udisksdevice.cpp:124
-#, fuzzy, qt-format
-#| msgctxt "udisksdevice|"
-#| msgid "%1 GiB"
+#, qt-format
 msgctxt "udisksdevice|"
 msgid "%1 GB"
-msgstr "%1 GiB"
+msgstr "%1 GB"
 
 #. MetricBinaryDialect size in 10^12 bytes
 #. ----------
 #. JEDECBinaryDialect memory size in 10^40 bytes
 #: solid/devices/backends/udisks2/udisksdevice.cpp:97
 #: solid/devices/backends/udisks2/udisksdevice.cpp:127
-#, fuzzy, qt-format
-#| msgctxt "udisksdevice|"
-#| msgid "%1 TiB"
+#, qt-format
 msgctxt "udisksdevice|"
 msgid "%1 TB"
-msgstr "%1 TiB"
+msgstr "%1 TB"
 
 #. MetricBinaryDialect size in 10^15 bytes
 #. ----------
@@ -170,7 +156,7 @@ msgstr "%1 TiB"
 #, qt-format
 msgctxt "udisksdevice|"
 msgid "%1 PB"
-msgstr ""
+msgstr "%1 PB"
 
 #. MetricBinaryDialect size in 10^18 byte
 #. ----------
@@ -180,7 +166,7 @@ msgstr ""
 #, qt-format
 msgctxt "udisksdevice|"
 msgid "%1 EB"
-msgstr ""
+msgstr "%1 EB"
 
 #. MetricBinaryDialect size in 10^21 bytes
 #. ----------
@@ -190,7 +176,7 @@ msgstr ""
 #, qt-format
 msgctxt "udisksdevice|"
 msgid "%1 ZB"
-msgstr ""
+msgstr "%1 ZB"
 
 #. MetricBinaryDialect size in 10^24 bytes
 #. ----------
@@ -200,16 +186,14 @@ msgstr ""
 #, qt-format
 msgctxt "udisksdevice|"
 msgid "%1 YB"
-msgstr ""
+msgstr "%1 YB"
 
 #. JEDECBinaryDialect memory size in 1024 bytes
 #: solid/devices/backends/udisks2/udisksdevice.cpp:118
-#, fuzzy, qt-format
-#| msgctxt "udisksdevice|"
-#| msgid "%1 KiB"
+#, qt-format
 msgctxt "udisksdevice|"
 msgid "%1 KB"
-msgstr "%1 KiB"
+msgstr "%1 KB"
 
 #. IECBinaryDialect size in 1024 bytes
 #: solid/devices/backends/udisks2/udisksdevice.cpp:148
@@ -244,71 +228,61 @@ msgstr "%1 TiB"
 #, qt-format
 msgctxt "udisksdevice|"
 msgid "%1 PiB"
-msgstr ""
+msgstr "%1 PiB"
 
 #. IECBinaryDialect size in 10^60 bytes
 #: solid/devices/backends/udisks2/udisksdevice.cpp:163
 #, qt-format
 msgctxt "udisksdevice|"
 msgid "%1 EiB"
-msgstr ""
+msgstr "%1 EiB"
 
 #. IECBinaryDialect size in 10^70 bytes
 #: solid/devices/backends/udisks2/udisksdevice.cpp:166
 #, qt-format
 msgctxt "udisksdevice|"
 msgid "%1 ZiB"
-msgstr ""
+msgstr "%1 ZiB"
 
 #. IECBinaryDialect size in 10^80 bytes
 #: solid/devices/backends/udisks2/udisksdevice.cpp:169
 #, qt-format
 msgctxt "udisksdevice|"
 msgid "%1 YiB"
-msgstr ""
+msgstr "%1 YiB"
 
 # rewrite-msgid: /Drive/Disk/
 #: solid/devices/backends/udisks2/udisksdevice.cpp:182
-#, fuzzy, qt-format
-#| msgctxt "Solid::Backends::Hal::HalDevice|%1 is the size"
-#| msgid "%1 External Hard Drive"
+#, qt-format
 msgctxt "QObject|%1 is the size, %2 is the block device name e.g. sda, sda1"
 msgid "%1 External Drive (%2)"
-msgstr "spoljašnji hard‑disk %1"
+msgstr "spoljašnji hard‑disk %1 (%2)"
 
 # rewrite-msgid: /Drive/Disk/
 #: solid/devices/backends/udisks2/udisksdevice.cpp:184
-#, fuzzy, qt-format
-#| msgctxt "Solid::Backends::Hal::HalDevice|%1 is the size"
-#| msgid "%1 External Hard Drive"
+#, qt-format
 msgctxt "QObject|%1 is the size, %2 is the block device name e.g. sda, sda1"
 msgid "%1 Internal Drive (%2)"
-msgstr "spoljašnji hard‑disk %1"
+msgstr "unutrašnji hard‑disk %1 (%2)"
 
+# rewrite-msgid: /Drive/Disk/
 #: solid/devices/backends/udisks2/udisksdevice.cpp:188
-#, fuzzy, qt-format
-#| msgctxt ""
-#| "Solid::Backends::Hal::HalDevice|%1 is CD-ROM/CD-R/etc; %2 is '/DVD-ROM'/'/"
-#| "DVD-R'/etc (with leading slash)"
-#| msgid "External %1%2 Drive"
+#, qt-format
 msgctxt "QObject|%1 is the block device name e.g. sda, sda1"
 msgid "External Drive (%1)"
-msgstr "spoljašnja %1%2 jedinica"
+msgstr "spoljašnji hard‑disk (%1)"
 
+# rewrite-msgid: /Drive/Disk/
 #: solid/devices/backends/udisks2/udisksdevice.cpp:190
-#, fuzzy, qt-format
-#| msgctxt ""
-#| "Solid::Backends::Hal::HalDevice|%1 is CD-ROM/CD-R/etc; %2 is '/DVD-ROM'/'/"
-#| "DVD-R'/etc (with leading slash)"
-#| msgid "External %1%2 Drive"
+#, qt-format
 msgctxt "QObject|%1 is the block device name e.g. sda, sda1"
 msgid "Internal Drive (%1)"
-msgstr "spoljašnja %1%2 jedinica"
+msgstr "unutrašnji hard‑disk (%1)"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:343
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "Swap Space"
-msgstr "razmenski prostor"
+msgstr "razmjenski prostor"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:365
 msgctxt "Solid::Backends::UDisks2::Device|"
@@ -497,7 +471,7 @@ msgstr "prazan DVD‑R"
 #: solid/devices/backends/udisks2/udisksdevice.cpp:556
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "DVD-R"
-msgstr "prazan DVD‑R"
+msgstr "DVD‑R"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:562
 msgctxt "Solid::Backends::UDisks2::Device|"
@@ -627,12 +601,9 @@ msgid "%1 Removable Media"
 msgstr "uklonjivi medijum %1"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:669
-#, fuzzy
-#| msgctxt "Solid::Backends::Hal::HalDevice|%1 is the size"
-#| msgid "%1 Removable Media"
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "Removable Media"
-msgstr "uklonjivi medijum %1"
+msgstr "uklonjivi medijum"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:673
 #, qt-format
@@ -641,12 +612,9 @@ msgid "%1 Media"
 msgstr "medijum %1"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:675
-#, fuzzy
-#| msgctxt "Solid::Backends::UDisks2::Manager|"
-#| msgid "Storage devices"
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "Storage Media"
-msgstr "Skladišni uređaji"
+msgstr "skladišni medijum"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:822
 msgctxt "Solid::Backends::UDisks2::Device|"
@@ -661,7 +629,7 @@ msgstr "Uređaj je trenutno zauzet"
 #: solid/devices/backends/udisks2/udisksdevice.cpp:826
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "The requested operation has failed"
-msgstr "Traženi postupak nije uspeo"
+msgstr "Traženi postupak nije uspio"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:828
 msgctxt "Solid::Backends::UDisks2::Device|"
@@ -701,7 +669,7 @@ msgstr "Uređaj se već demontira"
 #: solid/devices/backends/udisks2/udisksdevice.cpp:842
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "The operation timed out"
-msgstr "Isteklo vreme za postupak"
+msgstr "Isteklo vrijeme za postupak"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:844
 msgctxt "Solid::Backends::UDisks2::Device|"
@@ -719,14 +687,13 @@ msgid ""
 "Cannot request authentication for this action. The PolicyKit authentication "
 "system appears to be not available."
 msgstr ""
+"Ne mogu da zatražim autentifikaciju za ovu radnju. Izgleda da sistem "
+"autentifikacije PolicyKita nije dostupan."
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:850
-#, fuzzy
-#| msgctxt "Solid::Backends::UDisks2::Device|"
-#| msgid "The requested operation has been canceled"
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "The authentication prompt was canceled"
-msgstr "Traženi postupak je otkazan"
+msgstr "Upit za autentifikaciju je otkazan"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:852
 msgctxt "Solid::Backends::UDisks2::Device|"
@@ -877,7 +844,7 @@ msgstr "baterija"
 #: solid/devices/frontend/deviceinterface.cpp:77
 msgctxt "Solid::DeviceInterface|Network Share device type"
 msgid "Network Share"
-msgstr "mrežno deljenje"
+msgstr "mrežno dijeljenje"
 
 #: tools/solid-hardware/solid-hardware.cpp:218
 #: tools/solid-hardware/solid-hardware.cpp:341
@@ -965,63 +932,45 @@ msgid ""
 msgstr "             # Ako ima smisla, izbaci uređaj prema datom UDI‑ju.\n"
 
 #: tools/solid-hardware/solid-hardware.cpp:274
-#, fuzzy
-#| msgctxt "solid-hardware|"
-#| msgid ""
-#| "             # Listen to all add/remove events on supported hardware."
 msgctxt "solid-hardware|"
 msgid "             # Listen to all add/remove events on supported hardware.\n"
 msgstr ""
 "             # Slušaj za svim događajima dodavanja/uklanjanja na podržanom "
-"hardveru."
+"hardveru.\n"
 
 #: tools/solid-hardware/solid-hardware.cpp:277
 msgctxt "solid-hardware|"
 msgid "             # Monitor devices for changes.\n"
-msgstr ""
+msgstr "             # Nadgledaj izmjene na uređajima.\n"
 
 #: tools/solid-hardware/solid-hardware.cpp:280
-#, fuzzy
-#| msgctxt "solid-hardware|"
-#| msgid ""
-#| "             # If applicable, eject the device corresponding to 'udi'.\n"
 msgctxt "solid-hardware|"
 msgid ""
 "             # Send \"CanCheck\" request to the device corresponding to "
 "'udi'.\n"
-msgstr "             # Ako ima smisla, izbaci uređaj prema datom UDI‑ju.\n"
+msgstr ""
+"             # Pošalji zahtjev „CanCheck“ uređaju prema datom UDI‑ju.\n"
 
 #: tools/solid-hardware/solid-hardware.cpp:283
-#, fuzzy
-#| msgctxt "solid-hardware|"
-#| msgid ""
-#| "             # If applicable, eject the device corresponding to 'udi'.\n"
 msgctxt "solid-hardware|"
 msgid ""
 "             # Send \"Check\" request to the device corresponding to 'udi'.\n"
-msgstr "             # Ako ima smisla, izbaci uređaj prema datom UDI‑ju.\n"
+msgstr "             # Pošalji zahtjev „Check“ uređaju prema datom UDI‑ju.\n"
 
 #: tools/solid-hardware/solid-hardware.cpp:286
-#, fuzzy
-#| msgctxt "solid-hardware|"
-#| msgid ""
-#| "             # If applicable, eject the device corresponding to 'udi'.\n"
 msgctxt "solid-hardware|"
 msgid ""
 "             # Send \"CanRepair\" request to the device corresponding to "
 "'udi'.\n"
-msgstr "             # Ako ima smisla, izbaci uređaj prema datom UDI‑ju.\n"
+msgstr ""
+"             # Pošalji zahtjev „CanRepair“ uređaju prema datom UDI‑ju.\n"
 
 #: tools/solid-hardware/solid-hardware.cpp:289
-#, fuzzy
-#| msgctxt "solid-hardware|"
-#| msgid ""
-#| "             # If applicable, eject the device corresponding to 'udi'.\n"
 msgctxt "solid-hardware|"
 msgid ""
 "             # Send \"Repair\" request to the device corresponding to "
 "'udi'.\n"
-msgstr "             # Ako ima smisla, izbaci uređaj prema datom UDI‑ju.\n"
+msgstr "             # Pošalji zahtjev „Repair“ uređaju prema datom UDI‑ju.\n"
 
 #: tools/solid-hardware/solid-hardware.cpp:301
 msgctxt "solid-hardware|"
@@ -1075,30 +1024,30 @@ msgstr "Greška: %1 nema sučelje OpticalDrive."
 #, qt-format
 msgctxt "SolidHardware|"
 msgid "Device CanCheck: %1"
-msgstr ""
+msgstr "CanCheck uređaja: %1"
 
 #: tools/solid-hardware/solid-hardware.cpp:476
 #: tools/solid-hardware/solid-hardware.cpp:491
 msgctxt "SolidHardware|"
 msgid "no"
-msgstr ""
+msgstr "ne"
 
 #: tools/solid-hardware/solid-hardware.cpp:476
 #: tools/solid-hardware/solid-hardware.cpp:491
 msgctxt "SolidHardware|"
 msgid "yes"
-msgstr ""
+msgstr "da"
 
 #: tools/solid-hardware/solid-hardware.cpp:487
 msgctxt "SolidHardware|"
 msgid "Device Check: operation is not supported"
-msgstr ""
+msgstr "Check uređaja: postupak nije podržan"
 
 #: tools/solid-hardware/solid-hardware.cpp:491
 #, qt-format
 msgctxt "SolidHardware|"
 msgid "Device CanRepair: %1"
-msgstr ""
+msgstr "CanRepair uređaja: %1"
 
 #: tools/solid-hardware/solid-hardware.cpp:506
 #, qt-format
@@ -1110,350 +1059,14 @@ msgstr "Greška: %1"
 #, qt-format
 msgctxt "SolidHardware|"
 msgid "Device check: %1"
-msgstr ""
+msgstr "Provjera uređaja: %1"
 
 #: tools/solid-hardware/solid-hardware.cpp:577
 msgctxt "SolidHardware|"
 msgid "no error"
-msgstr ""
+msgstr "bez greške"
 
 #: tools/solid-hardware/solid-hardware.cpp:577
 msgctxt "SolidHardware|"
 msgid "has error"
-msgstr ""
-
-#~ msgctxt "udisksdevice|"
-#~ msgid "0 B"
-#~ msgstr "0 B"
-
-#~ msgctxt "Solid::Backends::UPower::UPowerDevice|battery technology"
-#~ msgid "Unknown"
-#~ msgstr "nepoznata"
-
-#~ msgctxt "solid-power|"
-#~ msgid "Tool to know and set the power management state of your device"
-#~ msgstr ""
-#~ "Alatka za očitavanje i postavljanje stanja upravljanja napajanjem na "
-#~ "uređaju"
-
-#~ msgctxt "solid-power|"
-#~ msgid "Command to execute"
-#~ msgstr "Naredba za izvršavanje"
-
-#~ msgctxt "solid-power|"
-#~ msgid "Show available commands"
-#~ msgstr "Prikaži raspoložive naredbe"
-
-#~ msgctxt "solid-power|"
-#~ msgid ""
-#~ "             # Show all the power management information from the "
-#~ "system.\n"
-#~ "             # - acPlugged: whether the device is connected to the AC or "
-#~ "not\n"
-#~ msgstr ""
-#~ "             # Prikazuje sve podatke o upravljanju napajanjem na "
-#~ "sistemu.\n"
-#~ "             # - acPlugged: da li je uređaj povezan na struju ili ne\n"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "%1 TiB"
-#~ msgstr "%1 TiB"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "%1 GiB"
-#~ msgstr "%1 GiB"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "%1 MiB"
-#~ msgstr "%1 MiB"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "%1 KiB"
-#~ msgstr "%1 KiB"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "%1 B"
-#~ msgstr "%1 B"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "0 B"
-#~ msgstr "0 B"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "WLAN Interface"
-#~ msgstr "WLAN sučelje"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Networking Interface"
-#~ msgstr "mrežno sučelje"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|First item of %1%2 Drive sentence"
-#~ msgid "CD-ROM"
-#~ msgstr "CD‑ROM"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|First item of %1%2 Drive sentence"
-#~ msgid "CD-R"
-#~ msgstr "CD‑R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|First item of %1%2 Drive sentence"
-#~ msgid "CD-RW"
-#~ msgstr "CD‑RW"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/DVD-ROM"
-#~ msgstr "/DVD‑ROM"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/DVD+R"
-#~ msgstr "/DVD+R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/DVD+RW"
-#~ msgstr "/DVD+RW"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/DVD-R"
-#~ msgstr "/DVD‑R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/DVD-RW"
-#~ msgstr "/DVD‑RW"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/DVD-RAM"
-#~ msgstr "/DVD‑RAM"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/DVD±R DL"
-#~ msgstr "/DVD±R DL"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/DVD±R"
-#~ msgstr "/DVD±R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/DVD±RW DL"
-#~ msgstr "/DVD±RW DL"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/DVD±RW"
-#~ msgstr "/DVD±RW"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/BD-ROM"
-#~ msgstr "/BD‑ROM"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/BD-R"
-#~ msgstr "/BD‑R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/BD-RE"
-#~ msgstr "/BD‑RE"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/HD DVD-ROM"
-#~ msgstr "/HD DVD‑ROM"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/HD DVD-R"
-#~ msgstr "/HD DVD‑R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|Second item of %1%2 Drive sentence"
-#~ msgid "/HD DVD-RW"
-#~ msgstr "/HD DVD‑RW"
-
-#~ msgctxt ""
-#~ "Solid::Backends::Hal::HalDevice|%1 is CD-ROM/CD-R/etc; %2 is '/DVD-ROM'/'/"
-#~ "DVD-R'/etc (with leading slash)"
-#~ msgid "%1%2 Drive"
-#~ msgstr "%1%2 jedinica"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "External Floppy Drive"
-#~ msgstr "spoljašnja disketna jedinica"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Floppy Drive"
-#~ msgstr "disketna jedinica"
-
-# rewrite-msgid: /Drive/Disk/
-#~ msgctxt "Solid::Backends::Hal::HalDevice|%1 is the size"
-#~ msgid "%1 Hard Drive"
-#~ msgstr "hard‑disk %1"
-
-# rewrite-msgid: /Drive/Disk/
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "External Hard Drive"
-#~ msgstr "spoljašnji hard‑disk"
-
-# rewrite-msgid: /Drive/Disk/
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Hard Drive"
-#~ msgstr "hard‑disk"
-
-#~ msgctxt ""
-#~ "Solid::Backends::Hal::HalDevice|%1 is the vendor, %2 is the model of the "
-#~ "device"
-#~ msgid "%1 %2"
-#~ msgstr "%1 %2"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Drive"
-#~ msgstr "jedinica"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "CD-ROM"
-#~ msgstr "CD‑ROM"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Blank CD-R"
-#~ msgstr "prazan CD‑R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "CD-R"
-#~ msgstr "CD‑R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Blank CD-RW"
-#~ msgstr "prazan CD‑RW"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "CD-RW"
-#~ msgstr "CD‑RW"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "DVD-ROM"
-#~ msgstr "DVD‑ROM"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Blank DVD-RAM"
-#~ msgstr "prazan DVD‑RAM"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "DVD-RAM"
-#~ msgstr "DVD‑RAM"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Blank DVD-R"
-#~ msgstr "prazan DVD‑R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "DVD-R"
-#~ msgstr "prazan DVD‑R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Blank DVD+R Dual-Layer"
-#~ msgstr "prazan DVD+R dvoslojni"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "DVD+R Dual-Layer"
-#~ msgstr "DVD+R dvoslojni"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Blank DVD-RW"
-#~ msgstr "prazan DVD‑RW"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "DVD-RW"
-#~ msgstr "DVD‑RW"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Blank DVD+R"
-#~ msgstr "prazan DVD+R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "DVD+R"
-#~ msgstr "DVD+R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Blank DVD+RW"
-#~ msgstr "prazan DVD+RW"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "DVD+RW"
-#~ msgstr "DVD+RW"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Blank DVD+RW Dual-Layer"
-#~ msgstr "prazan DVD+RW dvoslojni"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "DVD+RW Dual-Layer"
-#~ msgstr "DVD+RW dvoslojni"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "BD-ROM"
-#~ msgstr "BD‑ROM"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Blank BD-R"
-#~ msgstr "prazan BD‑R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "BD-R"
-#~ msgstr "BD‑R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Blank BD-RE"
-#~ msgstr "prazan BD‑RE"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "BD-RE"
-#~ msgstr "BD‑RE"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "HD DVD-ROM"
-#~ msgstr "HD DVD‑ROM"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Blank HD DVD-R"
-#~ msgstr "prazan HD DVD‑R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "HD DVD-R"
-#~ msgstr "HD DVD‑R"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Blank HD DVD-RW"
-#~ msgstr "prazan HD DVD‑RW"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "HD DVD-RW"
-#~ msgstr "HD DVD‑RW"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Audio CD"
-#~ msgstr "audio CD"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|%1 is the size"
-#~ msgid "%1 Encrypted Container"
-#~ msgstr "šifrovani sadržalac %1"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|"
-#~ msgid "Encrypted Container"
-#~ msgstr "šifrovani sadržalac"
-
-#~ msgctxt "Solid::Backends::Hal::HalDevice|%1 is the size"
-#~ msgid "%1 Media"
-#~ msgstr "medijum %1"
-
-# rewrite-msgid: /Drive/Disk/
-#~ msgctxt "Solid::Backends::UDisks2::Device|%1 is the size"
-#~ msgid "%1 External Hard Drive"
-#~ msgstr "spoljašnji hard‑disk %1"
-
-# rewrite-msgid: /Drive/Disk/
-#~ msgctxt "Solid::Backends::UDisks2::Device|%1 is the size"
-#~ msgid "%1 Hard Drive"
-#~ msgstr "hard‑disk %1"
-
-# rewrite-msgid: /Drive/Disk/
-#~ msgctxt "Solid::Backends::UDisks2::Device|"
-#~ msgid "External Hard Drive"
-#~ msgstr "spoljašnji hard‑disk"
-
-# rewrite-msgid: /Drive/Disk/
-#~ msgctxt "Solid::Backends::UDisks2::Device|"
-#~ msgid "Hard Drive"
-#~ msgstr "hard‑disk"
+msgstr "ima grešku"
