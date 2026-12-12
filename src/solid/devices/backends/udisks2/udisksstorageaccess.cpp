@@ -181,7 +181,7 @@ bool StorageAccess::repair()
     return c.callWithCallback(msg, this, SLOT(slotDBusReply(QDBusMessage)), SLOT(slotDBusError(QDBusError)));
 }
 
-static QString baseMountPoint(const QByteArray &dev)
+static QString baseMountPoint(const Device &device)
 {
     QString mountPoint;
 
@@ -195,12 +195,18 @@ static QString baseMountPoint(const QByteArray &dev)
             struct libmnt_iter *itr = mnt_new_iter(MNT_ITER_BACKWARD);
             struct libmnt_fs *fs;
 
-            const QByteArray devicePath = Utils::sanitizeValue(dev);
+            const auto deviceNumber = device.prop(QStringLiteral("DeviceNumber")).toULongLong();
+            const QByteArray devicePath = Utils::sanitizeValue(device.prop(QStringLiteral("Device")).toByteArray());
 
             while (mnt_table_next_fs(table, itr, &fs) == 0) {
-                if (mnt_fs_get_srcpath(fs) == devicePath //
-                    && (qstrcmp(mnt_fs_get_root(fs), "/") == 0) // Base mount point will have "/" as root fs
-                ) {
+                // Skip bind mounts of subdirectories.
+                if (qstrcmp(mnt_fs_get_root(fs), "/") != 0) {
+                    continue;
+                }
+
+                // UDisks may report /dev/dm-N while mountinfo uses /dev/mapper/name.
+                // Keep the path check for filesystems like Btrfs that use an anonymous device number.
+                if ((deviceNumber != 0 && mnt_fs_get_devno(fs) == deviceNumber) || mnt_fs_get_srcpath(fs) == devicePath) {
                     mountPoint = QFile::decodeName(mnt_fs_get_target(fs));
                     break;
                 }
@@ -212,29 +218,15 @@ static QString baseMountPoint(const QByteArray &dev)
         mnt_free_table(table);
     }
 #else
-    Q_UNUSED(dev);
+    Q_UNUSED(device);
 #endif
 
     return mountPoint;
 }
 
-QString StorageAccess::filePath() const
+static QString mountPointForDevice(const Device &device)
 {
-    if (isLuksDevice()) { // encrypted (and unlocked) device
-        const QString path = clearTextPath();
-        if (path.isEmpty() || path == QLatin1String("/")) {
-            return QString();
-        }
-        Device holderDevice(m_device->manager(), path);
-        const auto mntPoints = qdbus_cast<QByteArrayList>(holderDevice.prop(QStringLiteral("MountPoints")));
-        if (!mntPoints.isEmpty()) {
-            return QFile::decodeName(Utils::sanitizeValue(mntPoints.first())); // FIXME Solid doesn't support multiple mount points
-        } else {
-            return QString();
-        }
-    }
-
-    const auto mntPoints = qdbus_cast<QByteArrayList>(m_device->prop(QStringLiteral("MountPoints")));
+    const auto mntPoints = qdbus_cast<QByteArrayList>(device.prop(QStringLiteral("MountPoints")));
     if (mntPoints.isEmpty()) {
         return {};
     }
@@ -250,9 +242,23 @@ QString StorageAccess::filePath() const
     }
 
     // Device has bind mounts?
-    const QString basePoint = baseMountPoint(m_device->prop(QStringLiteral("Device")).toByteArray());
+    const QString basePoint = baseMountPoint(device);
 
     return !basePoint.isEmpty() ? basePoint : potentialMountPoint;
+}
+
+QString StorageAccess::filePath() const
+{
+    if (isLuksDevice()) {
+        const QString path = clearTextPath();
+        if (path.isEmpty() || path == QLatin1String("/")) {
+            return {};
+        }
+        const Device holderDevice(m_device->manager(), path);
+        return mountPointForDevice(holderDevice);
+    }
+
+    return mountPointForDevice(*m_device);
 }
 
 bool StorageAccess::isIgnored() const
