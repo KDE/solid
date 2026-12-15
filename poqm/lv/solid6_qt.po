@@ -6,13 +6,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2010.
 # Maris Nartiss <maris.kde@gmail.com>, 2011, 2024.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: solid_qt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-04-01 01:49+0000\n"
-"PO-Revision-Date: 2026-11-11 14:50+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:30+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -58,7 +59,7 @@ msgstr "iDevice"
 #: solid/devices/backends/imobile/imobilemanager.cpp:102
 msgctxt "Solid::Backends::IMobile::Manager|"
 msgid "iOS devices"
-msgstr "iOS iekārtas"
+msgstr "iOS ierīces"
 
 #: solid/devices/backends/kdeconnect/kdeconnectmanager.cpp:49
 msgctxt "Solid::Backends::KdeConnect::Manager|"
@@ -93,12 +94,12 @@ msgstr "Fotoaparāts"
 #: solid/devices/backends/udev/udevmanager.cpp:221
 msgctxt "Solid::Backends::UDev::UDevManager|"
 msgid "Devices"
-msgstr "Iekārtas"
+msgstr "Ierīces"
 
 #: solid/devices/backends/udev/udevmanager.cpp:222
 msgctxt "Solid::Backends::UDev::UDevManager|"
 msgid "Devices declared in your system"
-msgstr "Sistēmā deklarētās iekārtas"
+msgstr "Sistēmā deklarētās ierīces"
 
 #. MetricBinaryDialect size in bytes
 #. ----------
@@ -280,12 +281,12 @@ msgstr "Iekšējais disks (%1)"
 #: solid/devices/backends/udisks2/udisksdevice.cpp:343
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "Swap Space"
-msgstr "Mijmaiņas telpa"
+msgstr "Maiņatmiņa"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:365
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "Loop Device"
-msgstr "Cilpas iekārta"
+msgstr "Cilpas ierīce"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:381
 msgctxt "Solid::Backends::UDisks2::Device|First item of %1%2 Drive sentence"
@@ -401,12 +402,12 @@ msgstr "%1%2 diskdzinis"
 #: solid/devices/backends/udisks2/udisksdevice.cpp:451
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "External Floppy Drive"
-msgstr "Ārējā diskešu ierīce"
+msgstr "Ārējais diskešu diskdzinis"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:453
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "Floppy Drive"
-msgstr "Diskešu ierīce"
+msgstr "Diskešu diskdzinis"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:485
 #, qt-format
@@ -580,7 +581,7 @@ msgstr "Audio CD"
 #, qt-format
 msgctxt "Solid::Backends::UDisks2::Device|%1 is the size"
 msgid "%1 Encrypted Drive"
-msgstr "%1 šfirēts disks"
+msgstr "%1 šifrēts disks"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:658
 msgctxt "Solid::Backends::UDisks2::Device|"
@@ -612,7 +613,7 @@ msgstr "%1 datu nesējs"
 #: solid/devices/backends/udisks2/udisksdevice.cpp:675
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "Storage Media"
-msgstr "Krātuves iekārta"
+msgstr "Krātuves datu nesējs"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:822
 msgctxt "Solid::Backends::UDisks2::Device|"
@@ -622,12 +623,12 @@ msgstr "Jums nav tiesību veikt šo darbību"
 #: solid/devices/backends/udisks2/udisksdevice.cpp:824
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "The device is currently busy"
-msgstr "Iekārta pašlaik ir aizņemta"
+msgstr "Ierīce pašlaik ir aizņemta"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:826
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "The requested operation has failed"
-msgstr "Nebija iespējams izpildīt pieprasīto darbību"
+msgstr "Pieprasītā darbība neizdevās"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:828
 msgctxt "Solid::Backends::UDisks2::Device|"
@@ -642,37 +643,37 @@ msgstr "Ir padota nederīga vai nepareizi noformēta opcija"
 #: solid/devices/backends/udisks2/udisksdevice.cpp:832
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "The kernel driver for this filesystem type is not available"
-msgstr "Šai datņu sistēmai nav pieejams kodola modulis"
+msgstr "Šai datņu sistēmas tipam nav pieejams kodola draiveris"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:834
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "The device is already mounted"
-msgstr "Iekārta jau ir uzmontēta"
+msgstr "Ierīce jau ir piemontēta"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:836
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "The device is not mounted"
-msgstr "Iekārta nav montēta"
+msgstr "Ierīce nav piemontēta"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:838
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "The device is mounted by another user"
-msgstr "Iekārtu ir montējis cits lietotājs"
+msgstr "Ierīci ir piemontējis cits lietotājs"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:840
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "The device is already unmounting"
-msgstr "Iekārta jau tiek nomontēta"
+msgstr "Ierīce jau tiek atmontēta"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:842
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "The operation timed out"
-msgstr "Darbībai iestājās noilgums"
+msgstr "Darbībai iestājās noildze"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:844
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "The operation would wake up a disk that is in a deep-sleep state"
-msgstr "Darbība pamodinās disku, kas šobrīd ir cieši aizmidzis"
+msgstr "Darbība pamodinātu disku, kas ir dziļā miega režīmā"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:846
 msgctxt "Solid::Backends::UDisks2::Device|"
@@ -685,13 +686,13 @@ msgid ""
 "Cannot request authentication for this action. The PolicyKit authentication "
 "system appears to be not available."
 msgstr ""
-"Nevar pieprasīt darbībai nepieciešamo autorizāciju, jo nav pieejama "
-"PolicyKit autorizācijas sistēma."
+"Nevar pieprasīt autentifikāciju šai darbībai. Šķiet, ka nav pieejama "
+"„PolicyKit“ autentifikācijas sistēma."
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:850
 msgctxt "Solid::Backends::UDisks2::Device|"
 msgid "The authentication prompt was canceled"
-msgstr "Autorizācijas dialogs tika atcelts"
+msgstr "Autentifikācijas uzvedne tika atcelta"
 
 #: solid/devices/backends/udisks2/udisksdevice.cpp:852
 msgctxt "Solid::Backends::UDisks2::Device|"
@@ -706,7 +707,7 @@ msgstr "Krātuve"
 #: solid/devices/backends/udisks2/udisksmanager.cpp:107
 msgctxt "Solid::Backends::UDisks2::Manager|"
 msgid "Storage devices"
-msgstr "Krātuves iekārtas"
+msgstr "Krātuves ierīces"
 
 #: solid/devices/backends/upower/upowerdevice.cpp:120
 #, qt-format
@@ -752,7 +753,7 @@ msgstr "Energokontrole"
 #: solid/devices/backends/upower/upowermanager.cpp:62
 msgctxt "Solid::Backends::UPower::UPowerManager|"
 msgid "Batteries and other sources of power"
-msgstr "Baterijas un citi strāvas avoti"
+msgstr "Baterijas un citi barošanas avoti"
 
 #: solid/devices/backends/win/windevice.cpp:158
 msgctxt "Solid::Backends::Win::WinDevice|battery technology"
@@ -812,7 +813,7 @@ msgstr "Krātuves disks"
 #: solid/devices/frontend/deviceinterface.cpp:65
 msgctxt "Solid::DeviceInterface|Optical Drive device type"
 msgid "Optical Drive"
-msgstr "Optiskais dzinis"
+msgstr "Optiskais diskdzinis"
 
 #: solid/devices/frontend/deviceinterface.cpp:67
 msgctxt "Solid::DeviceInterface|Storage Volume device type"
@@ -848,7 +849,7 @@ msgstr "Tīkla mape"
 #: tools/solid-hardware/solid-hardware.cpp:341
 msgctxt "solid-hardware|"
 msgid "Device udi"
-msgstr "Iekārtas UDI"
+msgstr "Ierīces UDI"
 
 #: tools/solid-hardware/solid-hardware.cpp:230
 msgctxt "solid-hardware|"
@@ -922,7 +923,7 @@ msgstr "             # Ja piemērojams, piemontē ierīci pēc tās UDI.\n"
 msgctxt "solid-hardware|"
 msgid ""
 "             # If applicable, unmount the device corresponding to 'udi'.\n"
-msgstr "             # Ja piemērojams, nomontē ierīci pēc tās UDI.\n"
+msgstr "             # Ja piemērojams, atmontē ierīci pēc tās UDI.\n"
 
 #: tools/solid-hardware/solid-hardware.cpp:271
 msgctxt "solid-hardware|"
@@ -935,7 +936,7 @@ msgctxt "solid-hardware|"
 msgid "             # Listen to all add/remove events on supported hardware.\n"
 msgstr ""
 "             # Klausīties visus pievienošanas/noņemšanas notikumus "
-"atbilstošā aparatūrā.\n"
+"atbalstītā aparatūrā.\n"
 
 #: tools/solid-hardware/solid-hardware.cpp:277
 msgctxt "solid-hardware|"
@@ -988,7 +989,7 @@ msgstr "Rādīt pieejamās komandas"
 #: tools/solid-hardware/solid-hardware.cpp:328
 msgctxt "solid-hardware|"
 msgid "Show device details"
-msgstr "Rādīt iekārtas informāciju"
+msgstr "Rādīt ierīces informāciju"
 
 #: tools/solid-hardware/solid-hardware.cpp:329
 msgctxt "solid-hardware|"
@@ -998,7 +999,7 @@ msgstr "Rādīt nepārnesamu informāciju"
 #: tools/solid-hardware/solid-hardware.cpp:342
 msgctxt "solid-hardware|"
 msgid "Parent device udi"
-msgstr "Vecākiekārtas UDI"
+msgstr "Vecākierīces UDI"
 
 #: tools/solid-hardware/solid-hardware.cpp:384
 #, qt-format
