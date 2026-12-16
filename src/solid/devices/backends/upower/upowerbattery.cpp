@@ -300,7 +300,7 @@ void Battery::slotChanged()
         }
 
         if (old_energyFullDesign != m_energyFullDesign) {
-            Q_EMIT energyFullChanged(m_energyFullDesign, m_device.data()->udi());
+            Q_EMIT energyFullDesignChanged(m_energyFullDesign, m_device.data()->udi());
         }
 
         if (old_energyRate != m_energyRate) {
