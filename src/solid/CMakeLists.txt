@@ -4,11 +4,26 @@ include(devices/CMakeLists.txt)
 
 set(solid_LIB_SRCS ${solid_LIB_SRCS} ${solid_QM_LOADER})
 
-add_library(KF6Solid  ${solid_LIB_SRCS})
 set(solid_BUILD_INCLUDE_DIRS
     ${CMAKE_CURRENT_SOURCE_DIR}/..
     ${CMAKE_CURRENT_BINARY_DIR}/..
 )
+set(solid_PRIVATE_LIBS Qt6::Xml Qt6::Gui ${solid_OPTIONAL_LIBS})
+if (HAVE_DBUS)
+  list(APPEND solid_PRIVATE_LIBS Qt6::DBus)
+endif()
+
+# The library sources, compiled once for KF6Solid and for the static library of the tests.
+add_library(KF6Solid_objects OBJECT ${solid_LIB_SRCS})
+set_target_properties(KF6Solid_objects PROPERTIES POSITION_INDEPENDENT_CODE ON)
+if (BUILD_SHARED_LIBS)
+  # solid_export.h marks SOLID_EXPORT symbols for export, not import, when this is defined.
+  target_compile_definitions(KF6Solid_objects PRIVATE KF6Solid_EXPORTS)
+endif()
+target_include_directories(KF6Solid_objects PUBLIC "$<BUILD_INTERFACE:${solid_BUILD_INCLUDE_DIRS}>")
+target_link_libraries(KF6Solid_objects PUBLIC Qt6::Core PRIVATE ${solid_PRIVATE_LIBS})
+
+add_library(KF6Solid $<TARGET_OBJECTS:KF6Solid_objects>)
 target_include_directories(KF6Solid PUBLIC "$<BUILD_INTERFACE:${solid_BUILD_INCLUDE_DIRS}>")
 
 ecm_generate_export_header(KF6Solid
@@ -26,18 +41,12 @@ add_library(KF6::Solid ALIAS KF6Solid)
 # Apps must include <Solid/File> or <solid/file.h>
 target_include_directories(KF6Solid INTERFACE "$<INSTALL_INTERFACE:${KDE_INSTALL_INCLUDEDIR_KF}/Solid>")
 
-target_link_libraries(KF6Solid PUBLIC Qt6::Core
-                               PRIVATE Qt6::Xml
-                                       Qt6::Gui
-                                       ${solid_OPTIONAL_LIBS}
- )
-if (HAVE_DBUS)
-  target_link_libraries(KF6Solid PRIVATE Qt6::DBus)
-endif()
+target_link_libraries(KF6Solid PUBLIC Qt6::Core PRIVATE ${solid_PRIVATE_LIBS})
 
 set_target_properties(KF6Solid PROPERTIES  VERSION ${SOLID_VERSION}
                                            SOVERSION ${SOLID_SOVERSION}
                                            EXPORT_NAME Solid
+                                           AUTOMOC OFF
 )
 
 ecm_generate_headers(Solid_CamelCase_HEADERS
@@ -74,15 +83,10 @@ install(TARGETS KF6Solid EXPORT KF6SolidTargets ${KF_INSTALL_TARGETS_DEFAULT_ARG
 ########### static lib for tests  ###############
 
 if (BUILD_TESTING)
-  add_library(KF6Solid_static STATIC ${solid_LIB_SRCS})
-  set_target_properties(KF6Solid_static PROPERTIES COMPILE_FLAGS -DSOLID_STATIC_DEFINE=1)
-
-  target_link_libraries(KF6Solid_static PUBLIC Qt6::Core)
-  target_link_libraries(KF6Solid_static PRIVATE Qt6::Xml Qt6::Gui ${solid_OPTIONAL_LIBS})
-  if (HAVE_DBUS)
-    target_link_libraries(KF6Solid_static PRIVATE Qt6::DBus)
-  endif()
-  target_include_directories(KF6Solid_static PUBLIC "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/..;${CMAKE_CURRENT_BINARY_DIR}/..>")
+  add_library(KF6Solid_static STATIC $<TARGET_OBJECTS:KF6Solid_objects>)
+  set_target_properties(KF6Solid_static PROPERTIES AUTOMOC OFF)
+  target_link_libraries(KF6Solid_static PUBLIC Qt6::Core PRIVATE ${solid_PRIVATE_LIBS})
+  target_include_directories(KF6Solid_static PUBLIC "$<BUILD_INTERFACE:${solid_BUILD_INCLUDE_DIRS}>")
 endif()
 
 ########### install files ###############
