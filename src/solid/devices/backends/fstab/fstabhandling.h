@@ -9,6 +9,7 @@
 #define SOLID_BACKENDS_FSTAB_FSTABHANDLING_H
 
 #include <QMultiHash>
+#include <QSet>
 #include <QString>
 
 #include <functional>
@@ -33,6 +34,9 @@ public:
     static QHash<QString, QString> options(const QString &device);
     static QString fstype(const QString &device);
     static bool isNetworkFileSystem(const QString &device);
+    // Whether an autofs filesystem is mounted on mountPoint, as systemd and the autofs daemon do for
+    // an automount point. The share itself can be mounted on top of it or not.
+    static bool isAutofsMountPoint(const QString &mountPoint);
     static bool callSystemCommand(const QString &commandName, const QStringList &args, const QObject *recvr, std::function<void(QProcess *)> callback);
     static void flushMtabCache();
     static void flushFstabCache();
@@ -48,6 +52,7 @@ private:
     QHash<QString, QHash<QString, QString>> m_fstabOptionsCache;
     QHash<QString, QHash<QString, QString>> m_mtabOptionsCache;
     QHash<QString, QString> m_fstabFstypeCache;
+    QSet<QString> m_autofsMountPoints;
     bool m_fstabCacheValid;
     bool m_mtabCacheValid;
 };

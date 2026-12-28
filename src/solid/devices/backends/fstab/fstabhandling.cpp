@@ -8,6 +8,7 @@
 #include "fstabhandling.h"
 #include "fstab_debug.h"
 
+#include <QDir>
 #include <QFile>
 #include <QObject>
 #include <QProcess>
@@ -248,6 +249,12 @@ QStringList Solid::Backends::Fstab::FstabHandling::mountPoints(const QString &de
     return mountpoints;
 }
 
+bool Solid::Backends::Fstab::FstabHandling::isAutofsMountPoint(const QString &mountPoint)
+{
+    _k_updateMtabMountPointsCache();
+    return globalFstabCache->localData().m_autofsMountPoints.contains(QDir::cleanPath(mountPoint));
+}
+
 QHash<QString, QString> Solid::Backends::Fstab::FstabHandling::options(const QString &device)
 {
     _k_updateFstabMountPointsCache();
@@ -312,6 +319,7 @@ void Solid::Backends::Fstab::FstabHandling::_k_updateMtabMountPointsCache()
 
     globalFstabCache->localData().m_mtabCache.clear();
     globalFstabCache->localData().m_mtabOptionsCache.clear();
+    globalFstabCache->localData().m_autofsMountPoints.clear();
 
 #if HAVE_GETMNTINFO
 
@@ -325,6 +333,10 @@ void Solid::Backends::Fstab::FstabHandling::_k_updateMtabMountPointsCache()
 
     for (int i = 0; i < num_fs; i++) {
         QString type = _k_mntFstype(QFile::decodeName(mounted[i].f_fstypename));
+        if (type == QLatin1String("autofs")) {
+            globalFstabCache->localData().m_autofsMountPoints.insert(QDir::cleanPath(QFile::decodeName(mounted[i].f_mntonname)));
+            continue;
+        }
         if (_k_isFstabNetworkFileSystem(type, QString()) || _k_isFstabSupportedLocalFileSystem(type)) {
             const QString fsname = QFile::decodeName(mounted[i].f_mntfromname);
             const QString mountpoint = QFile::decodeName(mounted[i].f_mntonname);
@@ -351,6 +363,10 @@ void Solid::Backends::Fstab::FstabHandling::_k_updateMtabMountPointsCache()
 
     while (mnt_table_next_fs(table, itr, &fs) == 0) {
         const QString fstype = _k_mntFstype(QFile::decodeName(mnt_fs_get_fstype(fs)));
+        if (fstype == QLatin1String("autofs")) {
+            globalFstabCache->localData().m_autofsMountPoints.insert(QDir::cleanPath(QFile::decodeName(mnt_fs_get_target(fs))));
+            continue;
+        }
         if (_k_isFstabNetworkFileSystem(fstype, QString{}) || _k_isFstabSupportedLocalFileSystem(fstype)) {
             const QString mountpoint = QFile::decodeName(mnt_fs_get_target(fs));
             const QString fsname = QFile::decodeName(mnt_fs_get_srcpath(fs));

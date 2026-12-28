@@ -21,7 +21,7 @@ using namespace Solid::Backends::Fstab;
 
 namespace
 {
-bool isNetworkDeviceAccessibleToUser(const QString &device, const QString &filePath)
+bool isNetworkDeviceAccessibleToUser(const QString &device, const QString &filePath, bool isMounted)
 {
     // Limit the number of calls to `QDir::isReadable` since it does a call to `stat` which is blocking for the thread.
     // Network mounts like fuse.sshfs (used in KDE Connect for example) could still block when the phone disconnects, so filter these out too
@@ -30,6 +30,10 @@ bool isNetworkDeviceAccessibleToUser(const QString &device, const QString &fileP
         return true;
     }
 
+    // access() on an automount point mounts it, and waits for the server.
+    if (!isMounted && FstabHandling::isAutofsMountPoint(filePath)) {
+        return true;
+    }
     return QDir(filePath).isReadable();
 }
 }
@@ -58,7 +62,7 @@ FstabStorageAccess::FstabStorageAccess(Solid::Backends::Fstab::FstabDevice *devi
         // ignore overlay fs not pointing to / or seemingly mounted by user
         (fsIsOverlay && m_filePath != QLatin1String("/") && !inUserPath) ||
         // Ignore network devices where the user is missing read rights
-        !::isNetworkDeviceAccessibleToUser(device->device(), m_filePath);
+        !::isNetworkDeviceAccessibleToUser(device->device(), m_filePath, m_isAccessible);
 
     connect(device, &FstabDevice::mtabChanged, this, &FstabStorageAccess::onMtabChanged);
     QTimer::singleShot(0, this, SLOT(connectDBusSignals()));
