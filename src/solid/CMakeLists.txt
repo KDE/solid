@@ -86,6 +86,10 @@ if (BUILD_TESTING)
   add_library(KF6Solid_static STATIC $<TARGET_OBJECTS:KF6Solid_objects>)
   set_target_properties(KF6Solid_static PROPERTIES AUTOMOC OFF)
   target_link_libraries(KF6Solid_static PUBLIC Qt6::Core PRIVATE ${solid_PRIVATE_LIBS})
+  if (WIN32)
+    # The tests link the objects statically, so they declare the Solid symbols without dllimport.
+    target_compile_definitions(KF6Solid_static INTERFACE SOLID_STATIC_DEFINE=1)
+  endif()
   target_include_directories(KF6Solid_static PUBLIC "$<BUILD_INTERFACE:${solid_BUILD_INCLUDE_DIRS}>")
 endif()
 
