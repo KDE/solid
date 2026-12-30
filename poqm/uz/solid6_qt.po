@@ -32,7 +32,7 @@ msgstr "Fayl tizimi tomlari"
 #: solid/devices/backends/fstab/fstabmanager.cpp:81
 msgctxt "Solid::Backends::Fstab::FstabManager|"
 msgid "Mountable filesystems declared in your system"
-msgstr "Tizimingizda eʼlon qilingan ulangan fayl tizimlari"
+msgstr "Tizimingizda eʼlon qilingan ulanadigan fayl tizimlari"
 
 #: solid/devices/backends/imobile/imobiledevice.cpp:90
 msgctxt "imobiledevice|Company name"
