@@ -307,7 +307,7 @@ void SolidHwTest::testDeviceInterfaceIntrospection()
 void SolidHwTest::testDeviceInterfaceIntrospectionCornerCases()
 {
     QCOMPARE(Solid::DeviceInterface::typeToString((Solid::DeviceInterface::Type)-1), QString());
-    QCOMPARE((int)Solid::DeviceInterface::stringToType(QStringLiteral("blup")), -1);
+    QCOMPARE(Solid::DeviceInterface::stringToType(QStringLiteral("blup")), Solid::DeviceInterface::Type::Unknown);
 }
 
 static QStringList to_string_list(const QList<Solid::Device> &list)

@@ -43,7 +43,13 @@ Solid::DeviceInterface::Type Solid::DeviceInterface::stringToType(const QString 
 {
     int index = staticMetaObject.indexOfEnumerator("Type");
     QMetaEnum metaEnum = staticMetaObject.enumerator(index);
-    return (Type)metaEnum.keyToValue(type.toUtf8().constData());
+    const auto value = metaEnum.keyToValue(type.toUtf8().constData());
+
+    if (value == -1) {
+        return Type::Unknown;
+    }
+
+    return (Type)value;
 }
 
 QString Solid::DeviceInterface::typeDescription(Type type)
