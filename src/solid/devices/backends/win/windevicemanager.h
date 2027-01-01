@@ -15,17 +15,17 @@
 #include <qt_windows.h>
 #include <winioctl.h>
 
-inline QString qGetLastError(ulong errorNummber = GetLastError())
+inline QString qGetLastError(ulong errorNumber = GetLastError())
 {
     LPVOID error = NULL;
     size_t len = FormatMessage(FORMAT_MESSAGE_ALLOCATE_BUFFER | FORMAT_MESSAGE_FROM_SYSTEM | FORMAT_MESSAGE_IGNORE_INSERTS,
                                NULL,
-                               errorNummber,
+                               errorNumber,
                                MAKELANGID(LANG_NEUTRAL, SUBLANG_DEFAULT),
                                (LPWSTR)&error,
                                0,
                                NULL);
-    QString out = QString::fromWCharArray((wchar_t *)error, (int)len).trimmed().append(QStringLiteral(" %1")).arg(errorNummber);
+    QString out = QString::fromWCharArray((wchar_t *)error, (int)len).trimmed().append(QStringLiteral(" %1")).arg(errorNumber);
     LocalFree(error);
     return out;
 }

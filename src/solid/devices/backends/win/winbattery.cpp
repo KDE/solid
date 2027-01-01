@@ -105,7 +105,7 @@ void WinBattery::powerChanged()
 {
     const int old_charge = m_charge;
     const int old_capacity = m_capacity;
-    const int old_cyleCount = m_cycleCount;
+    const int old_cycleCount = m_cycleCount;
     const Solid::Battery::ChargeState old_state = m_state;
     const bool old_isPowerSupply = m_isPowerSupply;
     const double old_energy = m_energy;
@@ -193,7 +193,7 @@ void WinBattery::powerChanged()
         Q_EMIT capacityChanged(m_capacity, m_device->udi());
     }
 
-    if (m_cycleCount != old_cyleCount) {
+    if (m_cycleCount != old_cycleCount) {
         Q_EMIT cycleCountChanged(m_cycleCount, m_device->udi());
     }
 

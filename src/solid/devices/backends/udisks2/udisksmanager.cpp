@@ -212,7 +212,7 @@ void Manager::slotInterfacesAdded(const QDBusObjectPath &object_path, const Vari
     }
 
     // We need to re-fetch all existing interfaces to ensure by the time we emit "add" for FileSystem
-    // the rest is up to date (e.g. if Loop gets updated after we gained FileSystem) some propertes aren't updated yet.
+    // the rest is up to date (e.g. if Loop gets updated after we gained FileSystem) some properties aren't updated yet.
     // We'll skip Block as every device we are interested in will be a Block device.
     QStringList oldInterfaces = cachedIt->keys();
     oldInterfaces.removeOne(QStringLiteral(UD2_DBUS_INTERFACE_BLOCK));
@@ -294,7 +294,7 @@ void Manager::slotInterfacesRemoved(const QDBusObjectPath &object_path, const QS
     } else {
         /*
          * Changes in the interface composition may change if a device
-         * matches a Predicate. We have to do a remove-and-readd cycle
+         * matches a Predicate. We have to do a remove-and-re-add cycle
          * as there is no dedicated signal for Predicate reevaluation.
          */
         Q_EMIT deviceRemoved(udi);

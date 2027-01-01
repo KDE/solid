@@ -53,7 +53,7 @@ public:
     // solid-hardware6 utility and that one remains stuck after a successful return
     // from IOKitOpticalDrive::eject(). It does so too when using the hdiutil external
     // utility which cannot be due to using QProcess (to the best of my knowledge).
-    // NB: the full-fledged approach using a cancel sourc ref (cancel_signal) etc. may
+    // NB: the full-fledged approach using a cancel source ref (cancel_signal) etc. may
     // well be too complicated.
 
     typedef struct DAContext {

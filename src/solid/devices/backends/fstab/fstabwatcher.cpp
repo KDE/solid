@@ -90,7 +90,7 @@ FstabWatcher::FstabWatcher()
     }
 #else
     // The BSDs do not have an /etc/mtab. So, we resort to periodically
-    // checking the list of all mounted file sytems for changes.
+    // checking the list of all mounted file systems for changes.
     startTimer(1000);
 #endif
 

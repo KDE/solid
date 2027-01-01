@@ -32,7 +32,7 @@ namespace UDev
 {
 /*!
  * @brief The ArmIdPart struct
- * Describes specfic CPU Model. Is used to
+ * Describes specific CPU Model. Is used to
  * convert numerical CPU ID to name string.
  */
 struct ArmIdPart {
@@ -42,7 +42,7 @@ struct ArmIdPart {
 
 struct ArmCpuImplementer {
     const int id; //! CPU vendor ID
-    const struct ArmIdPart *parts; //! pointer to an array of parts, last elemnt will have ID -1
+    const struct ArmIdPart *parts; //! pointer to an array of parts, last element will have ID -1
     const char *name; //! CPU vendor name
 };
 

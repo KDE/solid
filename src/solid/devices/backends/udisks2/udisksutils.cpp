@@ -13,8 +13,8 @@ using namespace Solid::Backends::UDisks2;
 QByteArray Utils::sanitizeValue(const QByteArray &value)
 {
     QByteArray blob = value;
-    // UDisks2 sends us null terminated strings, make sure to strip the extranous \0 in favor of the implicit \0.
-    // Otherwise comparision becomes unnecessarily complicated because 'foo\0' != 'foo'. QByteArrays are implicitly
+    // UDisks2 sends us null terminated strings, make sure to strip the extraneous \0 in favor of the implicit \0.
+    // Otherwise comparison becomes unnecessarily complicated because 'foo\0' != 'foo'. QByteArrays are implicitly
     // terminated already.
     while (blob.endsWith('\0')) {
         blob.chop(1);

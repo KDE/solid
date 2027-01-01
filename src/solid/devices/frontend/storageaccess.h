@@ -180,7 +180,7 @@ public:
 
 Q_SIGNALS:
     /*!
-     * This signal is emitted when the accessiblity of this device
+     * This signal is emitted when the accessibility of this device
      * has changed.
      */
     void accessibilityChanged(bool accessible, const QString &udi);
