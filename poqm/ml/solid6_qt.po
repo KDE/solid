@@ -854,79 +854,79 @@ msgctxt "Solid::Backends::Win::WinDevice|battery technology"
 msgid "Unknown"
 msgstr "അജ്ഞാതം"
 
-#: solid/devices/frontend/deviceinterface.cpp:53
+#: solid/devices/frontend/deviceinterface.cpp:59
 #, fuzzy
 msgctxt "Solid::DeviceInterface|Unknown device type"
 msgid "Unknown"
 msgstr "അജ്ഞാതം"
 
-#: solid/devices/frontend/deviceinterface.cpp:55
+#: solid/devices/frontend/deviceinterface.cpp:61
 #, fuzzy
 msgctxt "Solid::DeviceInterface|Generic Interface device type"
 msgid "Generic Interface"
 msgstr "പൊതുവായ സംയോജകഘടകങ്ങള്‍"
 
-#: solid/devices/frontend/deviceinterface.cpp:57
+#: solid/devices/frontend/deviceinterface.cpp:63
 #, fuzzy
 msgctxt "Solid::DeviceInterface|Processor device type"
 msgid "Processor"
 msgstr "പ്രോസ്സസര്‍"
 
-#: solid/devices/frontend/deviceinterface.cpp:59
+#: solid/devices/frontend/deviceinterface.cpp:65
 #, fuzzy
 msgctxt "Solid::DeviceInterface|Block device type"
 msgid "Block"
 msgstr "ബ്ലോക്ക്"
 
-#: solid/devices/frontend/deviceinterface.cpp:61
+#: solid/devices/frontend/deviceinterface.cpp:67
 #, fuzzy
 msgctxt "Solid::DeviceInterface|Storage Access device type"
 msgid "Storage Access"
 msgstr "സംഭരണ സമീപനം"
 
-#: solid/devices/frontend/deviceinterface.cpp:63
+#: solid/devices/frontend/deviceinterface.cpp:69
 #, fuzzy
 msgctxt "Solid::DeviceInterface|Storage Drive device type"
 msgid "Storage Drive"
 msgstr "സംഭരണ ഡ്രൈവ്"
 
-#: solid/devices/frontend/deviceinterface.cpp:65
+#: solid/devices/frontend/deviceinterface.cpp:71
 #, fuzzy
 msgctxt "Solid::DeviceInterface|Optical Drive device type"
 msgid "Optical Drive"
 msgstr "ഒപ്റ്റിക്കല്‍ ഡ്രൈവ്"
 
-#: solid/devices/frontend/deviceinterface.cpp:67
+#: solid/devices/frontend/deviceinterface.cpp:73
 #, fuzzy
 msgctxt "Solid::DeviceInterface|Storage Volume device type"
 msgid "Storage Volume"
 msgstr "സംഭരണ വോള്യം"
 
-#: solid/devices/frontend/deviceinterface.cpp:69
+#: solid/devices/frontend/deviceinterface.cpp:75
 #, fuzzy
 msgctxt "Solid::DeviceInterface|Optical Disc device type"
 msgid "Optical Disc"
 msgstr "ഒപ്റ്റിക്കല്‍ ഡിസ്ക്ക്"
 
-#: solid/devices/frontend/deviceinterface.cpp:71
+#: solid/devices/frontend/deviceinterface.cpp:77
 #, fuzzy
 msgctxt "Solid::DeviceInterface|Camera device type"
 msgid "Camera"
 msgstr "ക്യാമറ"
 
-#: solid/devices/frontend/deviceinterface.cpp:73
+#: solid/devices/frontend/deviceinterface.cpp:79
 #, fuzzy
 msgctxt "Solid::DeviceInterface|Portable Media Player device type"
 msgid "Portable Media Player"
 msgstr "കൊണ്ടുനടക്കാവുന്ന മീഡിയ പ്ലെയര്‍"
 
-#: solid/devices/frontend/deviceinterface.cpp:75
+#: solid/devices/frontend/deviceinterface.cpp:81
 #, fuzzy
 msgctxt "Solid::DeviceInterface|Battery device type"
 msgid "Battery"
 msgstr "ബാറ്ററി"
 
-#: solid/devices/frontend/deviceinterface.cpp:77
+#: solid/devices/frontend/deviceinterface.cpp:83
 #, fuzzy
 msgctxt "Solid::DeviceInterface|Network Share device type"
 msgid "Network Share"

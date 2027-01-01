@@ -818,7 +818,7 @@ msgctxt "Solid::Backends::Win::WinDevice|battery technology"
 msgid "Unknown"
 msgstr "Peranti tidak diketahui"
 
-#: solid/devices/frontend/deviceinterface.cpp:53
+#: solid/devices/frontend/deviceinterface.cpp:59
 #, fuzzy
 #| msgctxt "Unknown device type"
 #| msgid "Unknown"
@@ -826,7 +826,7 @@ msgctxt "Solid::DeviceInterface|Unknown device type"
 msgid "Unknown"
 msgstr "Peranti tidak diketahui"
 
-#: solid/devices/frontend/deviceinterface.cpp:55
+#: solid/devices/frontend/deviceinterface.cpp:61
 #, fuzzy
 #| msgctxt "Generic Interface device type"
 #| msgid "Generic Interface"
@@ -834,7 +834,7 @@ msgctxt "Solid::DeviceInterface|Generic Interface device type"
 msgid "Generic Interface"
 msgstr "Jenis peranti pengantaramuka generik"
 
-#: solid/devices/frontend/deviceinterface.cpp:57
+#: solid/devices/frontend/deviceinterface.cpp:63
 #, fuzzy
 #| msgctxt "Processor device type"
 #| msgid "Processor"
@@ -842,7 +842,7 @@ msgctxt "Solid::DeviceInterface|Processor device type"
 msgid "Processor"
 msgstr "Jenis peranti pemproses"
 
-#: solid/devices/frontend/deviceinterface.cpp:59
+#: solid/devices/frontend/deviceinterface.cpp:65
 #, fuzzy
 #| msgctxt "Block device type"
 #| msgid "Block"
@@ -850,7 +850,7 @@ msgctxt "Solid::DeviceInterface|Block device type"
 msgid "Block"
 msgstr "Jenis blok peranti"
 
-#: solid/devices/frontend/deviceinterface.cpp:61
+#: solid/devices/frontend/deviceinterface.cpp:67
 #, fuzzy
 #| msgctxt "Storage Access device type"
 #| msgid "Storage Access"
@@ -858,7 +858,7 @@ msgctxt "Solid::DeviceInterface|Storage Access device type"
 msgid "Storage Access"
 msgstr "Jenis peranti pencapai storan"
 
-#: solid/devices/frontend/deviceinterface.cpp:63
+#: solid/devices/frontend/deviceinterface.cpp:69
 #, fuzzy
 #| msgctxt "Storage Drive device type"
 #| msgid "Storage Drive"
@@ -866,7 +866,7 @@ msgctxt "Solid::DeviceInterface|Storage Drive device type"
 msgid "Storage Drive"
 msgstr "Jenis peranti pemacu storan"
 
-#: solid/devices/frontend/deviceinterface.cpp:65
+#: solid/devices/frontend/deviceinterface.cpp:71
 #, fuzzy
 #| msgctxt "Optical Drive device type"
 #| msgid "Optical Drive"
@@ -874,7 +874,7 @@ msgctxt "Solid::DeviceInterface|Optical Drive device type"
 msgid "Optical Drive"
 msgstr "Jenis peranti pemacu optikal"
 
-#: solid/devices/frontend/deviceinterface.cpp:67
+#: solid/devices/frontend/deviceinterface.cpp:73
 #, fuzzy
 #| msgctxt "Storage Volume device type"
 #| msgid "Storage Volume"
@@ -882,7 +882,7 @@ msgctxt "Solid::DeviceInterface|Storage Volume device type"
 msgid "Storage Volume"
 msgstr "Jenis peranti muatan storan"
 
-#: solid/devices/frontend/deviceinterface.cpp:69
+#: solid/devices/frontend/deviceinterface.cpp:75
 #, fuzzy
 #| msgctxt "Optical Disc device type"
 #| msgid "Optical Disc"
@@ -890,7 +890,7 @@ msgctxt "Solid::DeviceInterface|Optical Disc device type"
 msgid "Optical Disc"
 msgstr "Jenis peranti cakera optik"
 
-#: solid/devices/frontend/deviceinterface.cpp:71
+#: solid/devices/frontend/deviceinterface.cpp:77
 #, fuzzy
 #| msgctxt "Camera device type"
 #| msgid "Camera"
@@ -898,7 +898,7 @@ msgctxt "Solid::DeviceInterface|Camera device type"
 msgid "Camera"
 msgstr "Jenis peranti kamera"
 
-#: solid/devices/frontend/deviceinterface.cpp:73
+#: solid/devices/frontend/deviceinterface.cpp:79
 #, fuzzy
 #| msgctxt "Portable Media Player device type"
 #| msgid "Portable Media Player"
@@ -906,7 +906,7 @@ msgctxt "Solid::DeviceInterface|Portable Media Player device type"
 msgid "Portable Media Player"
 msgstr "Jenis peranti pemain media mudah bawa"
 
-#: solid/devices/frontend/deviceinterface.cpp:75
+#: solid/devices/frontend/deviceinterface.cpp:81
 #, fuzzy
 #| msgctxt "Battery device type"
 #| msgid "Battery"
@@ -914,7 +914,7 @@ msgctxt "Solid::DeviceInterface|Battery device type"
 msgid "Battery"
 msgstr "Jenis peranti bateri"
 
-#: solid/devices/frontend/deviceinterface.cpp:77
+#: solid/devices/frontend/deviceinterface.cpp:83
 #, fuzzy
 #| msgctxt "Network Interface device type"
 #| msgid "Network Interface"

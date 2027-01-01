@@ -792,67 +792,67 @@ msgctxt "Solid::Backends::Win::WinDevice|battery technology"
 msgid "Unknown"
 msgstr "Άγνωστη"
 
-#: solid/devices/frontend/deviceinterface.cpp:53
+#: solid/devices/frontend/deviceinterface.cpp:59
 msgctxt "Solid::DeviceInterface|Unknown device type"
 msgid "Unknown"
 msgstr "Άγνωστος"
 
-#: solid/devices/frontend/deviceinterface.cpp:55
+#: solid/devices/frontend/deviceinterface.cpp:61
 msgctxt "Solid::DeviceInterface|Generic Interface device type"
 msgid "Generic Interface"
 msgstr "Γενική διεπαφή"
 
-#: solid/devices/frontend/deviceinterface.cpp:57
+#: solid/devices/frontend/deviceinterface.cpp:63
 msgctxt "Solid::DeviceInterface|Processor device type"
 msgid "Processor"
 msgstr "Επεξεργαστής"
 
-#: solid/devices/frontend/deviceinterface.cpp:59
+#: solid/devices/frontend/deviceinterface.cpp:65
 msgctxt "Solid::DeviceInterface|Block device type"
 msgid "Block"
 msgstr "Μπλοκ"
 
-#: solid/devices/frontend/deviceinterface.cpp:61
+#: solid/devices/frontend/deviceinterface.cpp:67
 msgctxt "Solid::DeviceInterface|Storage Access device type"
 msgid "Storage Access"
 msgstr "Πρόσβαση σε χώρο αποθήκευσης"
 
-#: solid/devices/frontend/deviceinterface.cpp:63
+#: solid/devices/frontend/deviceinterface.cpp:69
 msgctxt "Solid::DeviceInterface|Storage Drive device type"
 msgid "Storage Drive"
 msgstr "Οδηγός αποθήκευσης"
 
-#: solid/devices/frontend/deviceinterface.cpp:65
+#: solid/devices/frontend/deviceinterface.cpp:71
 msgctxt "Solid::DeviceInterface|Optical Drive device type"
 msgid "Optical Drive"
 msgstr "Οπτικός οδηγός"
 
-#: solid/devices/frontend/deviceinterface.cpp:67
+#: solid/devices/frontend/deviceinterface.cpp:73
 msgctxt "Solid::DeviceInterface|Storage Volume device type"
 msgid "Storage Volume"
 msgstr "Τόμος χώρου αποθήκευσης"
 
-#: solid/devices/frontend/deviceinterface.cpp:69
+#: solid/devices/frontend/deviceinterface.cpp:75
 msgctxt "Solid::DeviceInterface|Optical Disc device type"
 msgid "Optical Disc"
 msgstr "Οπτικός δίσκος"
 
-#: solid/devices/frontend/deviceinterface.cpp:71
+#: solid/devices/frontend/deviceinterface.cpp:77
 msgctxt "Solid::DeviceInterface|Camera device type"
 msgid "Camera"
 msgstr "Κάμερα"
 
-#: solid/devices/frontend/deviceinterface.cpp:73
+#: solid/devices/frontend/deviceinterface.cpp:79
 msgctxt "Solid::DeviceInterface|Portable Media Player device type"
 msgid "Portable Media Player"
 msgstr "Φορητός αναπαραγωγέας πολυμέσων"
 
-#: solid/devices/frontend/deviceinterface.cpp:75
+#: solid/devices/frontend/deviceinterface.cpp:81
 msgctxt "Solid::DeviceInterface|Battery device type"
 msgid "Battery"
 msgstr "Μπαταρία"
 
-#: solid/devices/frontend/deviceinterface.cpp:77
+#: solid/devices/frontend/deviceinterface.cpp:83
 msgctxt "Solid::DeviceInterface|Network Share device type"
 msgid "Network Share"
 msgstr "Κοινόχρηστος πόρος δικτύου"

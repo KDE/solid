@@ -780,67 +780,67 @@ msgctxt "Solid::Backends::Win::WinDevice|battery technology"
 msgid "Unknown"
 msgstr "Neznana"
 
-#: solid/devices/frontend/deviceinterface.cpp:53
+#: solid/devices/frontend/deviceinterface.cpp:59
 msgctxt "Solid::DeviceInterface|Unknown device type"
 msgid "Unknown"
 msgstr "Neznana"
 
-#: solid/devices/frontend/deviceinterface.cpp:55
+#: solid/devices/frontend/deviceinterface.cpp:61
 msgctxt "Solid::DeviceInterface|Generic Interface device type"
 msgid "Generic Interface"
 msgstr "Splošen vmesnik"
 
-#: solid/devices/frontend/deviceinterface.cpp:57
+#: solid/devices/frontend/deviceinterface.cpp:63
 msgctxt "Solid::DeviceInterface|Processor device type"
 msgid "Processor"
 msgstr "Procesor"
 
-#: solid/devices/frontend/deviceinterface.cpp:59
+#: solid/devices/frontend/deviceinterface.cpp:65
 msgctxt "Solid::DeviceInterface|Block device type"
 msgid "Block"
 msgstr "Blokovna"
 
-#: solid/devices/frontend/deviceinterface.cpp:61
+#: solid/devices/frontend/deviceinterface.cpp:67
 msgctxt "Solid::DeviceInterface|Storage Access device type"
 msgid "Storage Access"
 msgstr "Dostop do shrambe"
 
-#: solid/devices/frontend/deviceinterface.cpp:63
+#: solid/devices/frontend/deviceinterface.cpp:69
 msgctxt "Solid::DeviceInterface|Storage Drive device type"
 msgid "Storage Drive"
 msgstr "Pogon za shranjevanje"
 
-#: solid/devices/frontend/deviceinterface.cpp:65
+#: solid/devices/frontend/deviceinterface.cpp:71
 msgctxt "Solid::DeviceInterface|Optical Drive device type"
 msgid "Optical Drive"
 msgstr "Optični pogon"
 
-#: solid/devices/frontend/deviceinterface.cpp:67
+#: solid/devices/frontend/deviceinterface.cpp:73
 msgctxt "Solid::DeviceInterface|Storage Volume device type"
 msgid "Storage Volume"
 msgstr "Nosilec za shranjevanje"
 
-#: solid/devices/frontend/deviceinterface.cpp:69
+#: solid/devices/frontend/deviceinterface.cpp:75
 msgctxt "Solid::DeviceInterface|Optical Disc device type"
 msgid "Optical Disc"
 msgstr "Optični disk"
 
-#: solid/devices/frontend/deviceinterface.cpp:71
+#: solid/devices/frontend/deviceinterface.cpp:77
 msgctxt "Solid::DeviceInterface|Camera device type"
 msgid "Camera"
 msgstr "Fotoaparat"
 
-#: solid/devices/frontend/deviceinterface.cpp:73
+#: solid/devices/frontend/deviceinterface.cpp:79
 msgctxt "Solid::DeviceInterface|Portable Media Player device type"
 msgid "Portable Media Player"
 msgstr "Prenosen predstavnostni predvajalnik"
 
-#: solid/devices/frontend/deviceinterface.cpp:75
+#: solid/devices/frontend/deviceinterface.cpp:81
 msgctxt "Solid::DeviceInterface|Battery device type"
 msgid "Battery"
 msgstr "Baterija"
 
-#: solid/devices/frontend/deviceinterface.cpp:77
+#: solid/devices/frontend/deviceinterface.cpp:83
 msgctxt "Solid::DeviceInterface|Network Share device type"
 msgid "Network Share"
 msgstr "Omrežna souporaba"

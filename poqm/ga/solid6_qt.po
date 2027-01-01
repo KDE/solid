@@ -1040,7 +1040,7 @@ msgctxt "Solid::Backends::Win::WinDevice|battery technology"
 msgid "Unknown"
 msgstr "Anaithnid"
 
-#: solid/devices/frontend/deviceinterface.cpp:53
+#: solid/devices/frontend/deviceinterface.cpp:59
 #, fuzzy
 #| msgctxt "battery technology"
 #| msgid "Unknown"
@@ -1048,7 +1048,7 @@ msgctxt "Solid::DeviceInterface|Unknown device type"
 msgid "Unknown"
 msgstr "Anaithnid"
 
-#: solid/devices/frontend/deviceinterface.cpp:55
+#: solid/devices/frontend/deviceinterface.cpp:61
 #, fuzzy
 #| msgctxt "Generic Interface device type"
 #| msgid "Generic Interface"
@@ -1056,14 +1056,14 @@ msgctxt "Solid::DeviceInterface|Generic Interface device type"
 msgid "Generic Interface"
 msgstr "Comhéadan Ginearálta"
 
-#: solid/devices/frontend/deviceinterface.cpp:57
+#: solid/devices/frontend/deviceinterface.cpp:63
 #, fuzzy
 #| msgid "Processor"
 msgctxt "Solid::DeviceInterface|Processor device type"
 msgid "Processor"
 msgstr "Próiseálaí"
 
-#: solid/devices/frontend/deviceinterface.cpp:59
+#: solid/devices/frontend/deviceinterface.cpp:65
 #, fuzzy
 #| msgctxt "Block device type"
 #| msgid "Block"
@@ -1071,7 +1071,7 @@ msgctxt "Solid::DeviceInterface|Block device type"
 msgid "Block"
 msgstr "Bloc"
 
-#: solid/devices/frontend/deviceinterface.cpp:61
+#: solid/devices/frontend/deviceinterface.cpp:67
 #, fuzzy
 #| msgctxt "Storage Access device type"
 #| msgid "Storage Access"
@@ -1079,7 +1079,7 @@ msgctxt "Solid::DeviceInterface|Storage Access device type"
 msgid "Storage Access"
 msgstr "Rochtain Stórais"
 
-#: solid/devices/frontend/deviceinterface.cpp:63
+#: solid/devices/frontend/deviceinterface.cpp:69
 #, fuzzy
 #| msgctxt "Storage Drive device type"
 #| msgid "Storage Drive"
@@ -1087,7 +1087,7 @@ msgctxt "Solid::DeviceInterface|Storage Drive device type"
 msgid "Storage Drive"
 msgstr "Tiomántán Stórais"
 
-#: solid/devices/frontend/deviceinterface.cpp:65
+#: solid/devices/frontend/deviceinterface.cpp:71
 #, fuzzy
 #| msgctxt "Optical Drive device type"
 #| msgid "Optical Drive"
@@ -1095,7 +1095,7 @@ msgctxt "Solid::DeviceInterface|Optical Drive device type"
 msgid "Optical Drive"
 msgstr "Tiomántán Optúil"
 
-#: solid/devices/frontend/deviceinterface.cpp:67
+#: solid/devices/frontend/deviceinterface.cpp:73
 #, fuzzy
 #| msgctxt "Storage Volume device type"
 #| msgid "Storage Volume"
@@ -1103,7 +1103,7 @@ msgctxt "Solid::DeviceInterface|Storage Volume device type"
 msgid "Storage Volume"
 msgstr "Imleabhar Stórais"
 
-#: solid/devices/frontend/deviceinterface.cpp:69
+#: solid/devices/frontend/deviceinterface.cpp:75
 #, fuzzy
 #| msgctxt "Optical Disc device type"
 #| msgid "Optical Disc"
@@ -1111,21 +1111,21 @@ msgctxt "Solid::DeviceInterface|Optical Disc device type"
 msgid "Optical Disc"
 msgstr "Diosca Optúil"
 
-#: solid/devices/frontend/deviceinterface.cpp:71
+#: solid/devices/frontend/deviceinterface.cpp:77
 #, fuzzy
 #| msgid "Camera"
 msgctxt "Solid::DeviceInterface|Camera device type"
 msgid "Camera"
 msgstr "Ceamara"
 
-#: solid/devices/frontend/deviceinterface.cpp:73
+#: solid/devices/frontend/deviceinterface.cpp:79
 #, fuzzy
 #| msgid "Portable Media Player"
 msgctxt "Solid::DeviceInterface|Portable Media Player device type"
 msgid "Portable Media Player"
 msgstr "Seinnteoir Iniompair Meán"
 
-#: solid/devices/frontend/deviceinterface.cpp:75
+#: solid/devices/frontend/deviceinterface.cpp:81
 #, fuzzy
 #| msgctxt "Battery device type"
 #| msgid "Battery"
@@ -1133,7 +1133,7 @@ msgctxt "Solid::DeviceInterface|Battery device type"
 msgid "Battery"
 msgstr "Cadhnra"
 
-#: solid/devices/frontend/deviceinterface.cpp:77
+#: solid/devices/frontend/deviceinterface.cpp:83
 #, fuzzy
 #| msgctxt "Network Share device type"
 #| msgid "Network Share"

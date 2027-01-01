@@ -1045,7 +1045,7 @@ msgctxt "Solid::Backends::Win::WinDevice|battery technology"
 msgid "Unknown"
 msgstr "មិន​ស្គាល់"
 
-#: solid/devices/frontend/deviceinterface.cpp:53
+#: solid/devices/frontend/deviceinterface.cpp:59
 #, fuzzy
 #| msgctxt "battery technology"
 #| msgid "Unknown"
@@ -1053,7 +1053,7 @@ msgctxt "Solid::DeviceInterface|Unknown device type"
 msgid "Unknown"
 msgstr "មិន​ស្គាល់"
 
-#: solid/devices/frontend/deviceinterface.cpp:55
+#: solid/devices/frontend/deviceinterface.cpp:61
 #, fuzzy
 #| msgctxt "Generic Interface device type"
 #| msgid "Generic Interface"
@@ -1061,14 +1061,14 @@ msgctxt "Solid::DeviceInterface|Generic Interface device type"
 msgid "Generic Interface"
 msgstr "ចំណុច​ប្រទាក់​ទូទៅ"
 
-#: solid/devices/frontend/deviceinterface.cpp:57
+#: solid/devices/frontend/deviceinterface.cpp:63
 #, fuzzy
 #| msgid "Processor"
 msgctxt "Solid::DeviceInterface|Processor device type"
 msgid "Processor"
 msgstr "ប្រព័ន្ធ​ដំណើរការ"
 
-#: solid/devices/frontend/deviceinterface.cpp:59
+#: solid/devices/frontend/deviceinterface.cpp:65
 #, fuzzy
 #| msgctxt "Block device type"
 #| msgid "Block"
@@ -1076,7 +1076,7 @@ msgctxt "Solid::DeviceInterface|Block device type"
 msgid "Block"
 msgstr "ទប់​ស្កាត់"
 
-#: solid/devices/frontend/deviceinterface.cpp:61
+#: solid/devices/frontend/deviceinterface.cpp:67
 #, fuzzy
 #| msgctxt "Storage Access device type"
 #| msgid "Storage Access"
@@ -1084,7 +1084,7 @@ msgctxt "Solid::DeviceInterface|Storage Access device type"
 msgid "Storage Access"
 msgstr "ចូលដំណើរការ​ការ​ផ្ទុក"
 
-#: solid/devices/frontend/deviceinterface.cpp:63
+#: solid/devices/frontend/deviceinterface.cpp:69
 #, fuzzy
 #| msgctxt "Storage Drive device type"
 #| msgid "Storage Drive"
@@ -1092,7 +1092,7 @@ msgctxt "Solid::DeviceInterface|Storage Drive device type"
 msgid "Storage Drive"
 msgstr "ដ្រាយ​ផ្ទុក"
 
-#: solid/devices/frontend/deviceinterface.cpp:65
+#: solid/devices/frontend/deviceinterface.cpp:71
 #, fuzzy
 #| msgctxt "Optical Drive device type"
 #| msgid "Optical Drive"
@@ -1100,7 +1100,7 @@ msgctxt "Solid::DeviceInterface|Optical Drive device type"
 msgid "Optical Drive"
 msgstr "ដ្រាយ​អុបទិក"
 
-#: solid/devices/frontend/deviceinterface.cpp:67
+#: solid/devices/frontend/deviceinterface.cpp:73
 #, fuzzy
 #| msgctxt "Storage Volume device type"
 #| msgid "Storage Volume"
@@ -1108,7 +1108,7 @@ msgctxt "Solid::DeviceInterface|Storage Volume device type"
 msgid "Storage Volume"
 msgstr "ភាគ​ផ្ទុក"
 
-#: solid/devices/frontend/deviceinterface.cpp:69
+#: solid/devices/frontend/deviceinterface.cpp:75
 #, fuzzy
 #| msgctxt "Optical Disc device type"
 #| msgid "Optical Disc"
@@ -1116,21 +1116,21 @@ msgctxt "Solid::DeviceInterface|Optical Disc device type"
 msgid "Optical Disc"
 msgstr "ដាស​អុបទិក"
 
-#: solid/devices/frontend/deviceinterface.cpp:71
+#: solid/devices/frontend/deviceinterface.cpp:77
 #, fuzzy
 #| msgid "Camera"
 msgctxt "Solid::DeviceInterface|Camera device type"
 msgid "Camera"
 msgstr "ម៉ាស៊ីន​ថត"
 
-#: solid/devices/frontend/deviceinterface.cpp:73
+#: solid/devices/frontend/deviceinterface.cpp:79
 #, fuzzy
 #| msgid "Portable Media Player"
 msgctxt "Solid::DeviceInterface|Portable Media Player device type"
 msgid "Portable Media Player"
 msgstr "កម្មវិធី​ចាក់​មេឌៀ​ចល័ត"
 
-#: solid/devices/frontend/deviceinterface.cpp:75
+#: solid/devices/frontend/deviceinterface.cpp:81
 #, fuzzy
 #| msgctxt "Battery device type"
 #| msgid "Battery"
@@ -1138,7 +1138,7 @@ msgctxt "Solid::DeviceInterface|Battery device type"
 msgid "Battery"
 msgstr "ថ្ម"
 
-#: solid/devices/frontend/deviceinterface.cpp:77
+#: solid/devices/frontend/deviceinterface.cpp:83
 #, fuzzy
 #| msgctxt "Network Share device type"
 #| msgid "Network Share"
