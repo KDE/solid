@@ -859,7 +859,7 @@ Solid::ErrorType Device::errorToSolidError(const QString &error) const
         return Solid::DeviceBusy;
     } else if (error == QLatin1String(UD2_ERROR_FAILED)) {
         return Solid::OperationFailed;
-    } else if (error == QLatin1String(UD2_ERROR_CANCELED)) {
+    } else if (error == QLatin1String(UD2_ERROR_CANCELED) || error == QLatin1String(UD2_ERROR_ALREADY_CANCELLED)) {
         return Solid::UserCanceled;
     } else if (error == QLatin1String(UD2_ERROR_INVALID_OPTION)) {
         return Solid::InvalidOption;
