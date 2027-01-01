@@ -43,21 +43,21 @@ public:
     virtual Solid::Battery::BatteryType type() const = 0;
 
     /**
-     * Retrieves the current charge level of the battery normalised
+     * Retrieves the current charge level of the battery normalized
      * to percent.
      *
-     * @return the current charge level normalised to percent, or -1 if unknown
+     * @return the current charge level normalized to percent, or -1 if unknown
      */
     virtual int chargePercent() const = 0;
 
     /**
-     * Retrieves the battery capacity normalised to percent,
+     * Retrieves the battery capacity normalized to percent,
      * meaning how much energy can it hold compared to what it is designed to.
      * The capacity of the battery will reduce with age.
      * A capacity value less than 75% is usually a sign that you should renew your battery.
      *
      * @since 4.11
-     * @return the battery capacity normalised to percent
+     * @return the battery capacity normalized to percent
      */
     virtual int capacity() const = 0;
 

@@ -240,13 +240,13 @@ public:
     Solid::Battery::BatteryType type() const;
 
     /*!
-     * Returns the current charge level of the battery normalised
+     * Returns the current charge level of the battery normalized
      * to percent, or -1 if the charge level is unknown.
      */
     int chargePercent() const;
 
     /*!
-     * Returns the battery capacity normalised to percent,
+     * Returns the battery capacity normalized to percent,
      * meaning how much energy can it hold compared to what it is designed to.
      *
      * The capacity of the battery will reduce with age.
